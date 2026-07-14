@@ -1,0 +1,5 @@
+.env
+.venv/
+__pycache__/
+# Streamlit agent skills
+.agents/skills/developing-with-streamlit/
